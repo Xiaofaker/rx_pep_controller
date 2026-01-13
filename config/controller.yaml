@@ -1,0 +1,4 @@
+control_interval_ms: 20
+min_rwnd: 4096
+ack_mss_bytes: 1500
+delay_threshold_us: 50000
